@@ -48,7 +48,7 @@ function renderPosterWall(containerId) {
 
   container.innerHTML = pastPosters.map((poster, index) => `
     <div class="poster-tile" data-index="${index}">
-      <img src="${poster.image}" alt="${poster.name}">
+      <img src="${poster.image}" alt="${poster.name}" loading="lazy">
       <div class="poster-overlay">
         <span class="poster-name">${poster.name}</span>
         <span class="poster-year">${poster.year}</span>
@@ -82,7 +82,7 @@ function renderMediaWall(containerId) {
 
   container.innerHTML = mediaImages.map(item => `
     <div class="media-tile">
-      <img src="${item.image}" alt="${item.alt}">
+      <img src="${item.image}" alt="${item.alt}" loading="lazy">
     </div>
   `).join('');
 }

@@ -4,7 +4,7 @@ const pastPosters = [
   { image: "images/posters/ClubHell2026-2.jpg", name: "Cyclone", year: "2026" },
   { image: "images/posters/GruutLawijt2026.jpg", name: "Brave Murder Night", year: "2026" },
   { image: "images/posters/DDD2026.jpg", name: "Brave Murder Night", year: "2026" },
-  { image: "images/posters/sanktas2026.jpeg", name: "Sanktas", year: "2026" },
+  { image: "images/posters/Sanktas2026.jpeg", name: "Sanktas", year: "2026" },
   { image: "images/posters/clubk2026.jpeg", name: "Cyclone", year: "2026" },
   { image: "images/posters/Alcatraz 2026.jpg", name: "Cyclone", year: "2026" },
   { image: "images/posters/Kludde at Verlichte geest 2026.jpg", name: "Kludde", year: "2026" },
