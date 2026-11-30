@@ -159,11 +159,18 @@ document.addEventListener('keydown', (e) => {
 
 // ========== ACTIVE NAV ==========
 function setActiveNav() {
-  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  let currentPage = window.location.pathname.split('/').pop() || 'index.html';
+
+  // Handle Cloudflare Pages (removes .html)
+  if (currentPage === '' || currentPage === '/') {
+    currentPage = 'index.html';
+  } else if (!currentPage.endsWith('.html')) {
+    currentPage = currentPage + '.html';
+  }
 
   document.querySelectorAll('.nav a').forEach(link => {
     const href = link.getAttribute('href');
-    if (href === currentPage || (currentPage === '' && href === 'index.html') || (currentPage === 'index.html' && href === 'index.html')) {
+    if (href === currentPage || href.endsWith('/' + currentPage)) {
       link.classList.add('active');
     }
   });
