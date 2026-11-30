@@ -57,3 +57,22 @@
   .view-all {
     color: var(--text-muted);
   }
+
+  @media (max-width: 850px) {
+    .hero {
+      place-items: start start;
+    }
+
+    .hero-content {
+      padding-top: 120px;
+    }
+
+    .hero-content h1 br {
+      content: " ";
+      display: inline;
+    }
+
+    .hero-bg {
+      object-position: 55% 50%;   /* lower first value = more to the left */
+    }
+}

@@ -103,3 +103,18 @@
   .contact-link svg {
     flex-shrink: 0;
   }
+
+  @media (max-width: 850px) {
+    #contactcontainer {
+      padding-left: 100px;
+    }
+
+    #contact-footer-container {
+      padding-left: 100px;
+    }
+
+    .contact-page {
+      background-image: url('../images/scavenger studio 2 edit.png');
+      background-position: 10% 30%;
+    }
+}

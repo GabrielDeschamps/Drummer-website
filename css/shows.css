@@ -196,3 +196,23 @@
     .show-row { grid-template-columns: 1fr; gap: 0.75rem; }
     .poster-wall { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 6px; }
   }
+
+  @media (max-width: 850px) {
+  .shows-hero {
+    height: 50vh;
+  }
+
+  #showssection {
+    padding-top: 0px;
+  }
+
+  .shows-hero-bg {
+    display: none;
+  }
+
+  .shows-hero {
+    background-image: url('../images/ironmask alcatraz edit-3.png');
+    background-size: 140%;
+    background-position: center 30%;
+  }
+}
