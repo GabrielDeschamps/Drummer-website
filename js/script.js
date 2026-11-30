@@ -93,7 +93,7 @@ function renderReleasesWall(containerId) {
 
   container.innerHTML = releases.map((release, index) => `
     <div class="release-tile" data-index="${index}">
-      <img src="${release.image}" alt="${release.albumname}">
+      <img src="${release.image}" alt="${release.albumname}" loading="lazy">
       <div class="release-info">
         <span class="release-band">${release.bandname}</span>
         <span class="release-album">${release.albumname}</span>
