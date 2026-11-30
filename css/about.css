@@ -1,0 +1,116 @@
+.about-page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url('../images/TDR\ -\ Splintertime\ 2025\ edit-3.png');
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+
+.about-hero {
+  position: relative;
+  height: 80vh;
+  min-height: 480px;
+  max-height: 775px;
+  overflow: hidden;
+}
+
+.about-hero-image {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+  .about-hero-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, transparent 0%, transparent 40%, rgba(12,14,16,0.7) 70%, rgba(12,14,16,1) 100%);
+  }
+
+  .about-hero-content {
+    position: absolute;
+    right: 5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 750px;
+    text-align: left;
+  }
+  
+  .about-hero-content h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+  }
+  
+  .about-hero-content .about-text p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 1.3rem;
+  }
+  
+  /* Projects */
+  .projects-wrapper {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 4rem;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    align-items: start;
+  }
+
+  .projects-section {
+  position: relative;
+  z-index: 2;
+  background: var(--bg);
+  padding-top: 5rem;
+}
+  
+  .projects-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    position: sticky;
+    top: 120px;
+    margin: 0;
+  }
+  
+  .project-row {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .about-text a {
+    text-decoration: underline;
+  }
+  
+  .project-row:last-child { border-bottom: 1px solid var(--border); }
+  .project-period { font-size: 0.85rem; color: var(--text-muted); }
+  .project-name { font-size: 1.15rem; font-weight: 600; text-transform: uppercase; }
+  
+  @media (max-width: 950px) {
+    .about-hero { grid-template-columns: 1fr; }
+    .about-hero-image { height: 55vh; }
+    .about-hero-gradient {
+      background: linear-gradient(to bottom, transparent 0%, transparent 50%, rgba(12,14,16,0.8) 80%, rgba(12,14,16,1) 100%);
+    }
+  }
+  
+  @media (max-width: 700px) {
+    .projects-wrapper { grid-template-columns: 1fr; gap: 1.5rem; }
+    .projects-title { position: static; }
+    .project-row { grid-template-columns: 1fr; gap: 0.3rem; }
+  }

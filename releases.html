@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Releases – Gabriel Deschamps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/releases.css">
+</head>
+<body>
+  <main>
+    <section class="section">
+      <div class="container-wide">
+        <h2 class="section-title">Releases</h1>
+      </div>
+
+      <div class="releases-wall" id="releases-wall">
+        <!-- filled by JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-social">
+        <!-- your social icons -->
+      </div>
+      <p>© 2026 Gabriel Deschamps</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImage">
+      <div class="lightbox-caption">
+        <span id="lightboxName"></span>
+        <span id="lightboxAlbum"></span>
+        <span id="lightboxYear"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/releases.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+:root {
+    --bg: #0c0e10;
+    --bg-elevated: #14171a;
+    --bg-card: #1a1e22;
+    --text: #e8eaed;
+    --text-muted: #9aa0a6;
+    --accent: #3b82c4;
+    --accent-hover: #5b9bd5;
+    --border: #2a2f35;
+    --radius: 10px;
+    --max-width: 1100px;
+  }
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  
+  body {
+    font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url('../images/Charcoal%20Grain.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: .15;
+  pointer-events: none;
+  z-index: -1;
+} */
+  
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  
+  .container {
+    width: min(100% - 3rem, var(--max-width));
+    margin-inline: auto;
+  }
+  
+  .container-wide {
+    width: min(100% - 3rem, 1320px);
+    margin-inline: auto;
+  }
+  
+  /* Header */
+  .site-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    background: transparent;
+    transition: background 0.3s ease;
+  }
+  
+  .site-header.scrolled {
+    background: rgba(12, 14, 16, 0.5);
+    backdrop-filter: blur(12px);
+  }
+  
+  .logo {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 2.25rem;
+    list-style: none;
+  }
+  
+  .nav a {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.85;
+    transition: opacity 0.2s, color 0.2s;
+  }
+  
+  .nav a:hover {
+    opacity: 1;
+    color: #919898;
+    text-shadow: none;
+  }
+  
+  .nav a.active {
+    position: relative;
+  }
+  
+  .nav a.active::before {
+    content: "•";
+    position: absolute;
+    left: -.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+  }
+  
+  /* Mobile nav */
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 28px;
+    height: 20px;
+    position: relative;
+  }
+  
+  .nav-toggle span,
+  .nav-toggle span::before,
+  .nav-toggle span::after {
+    content: '';
+    display: block;
+    height: 1.5px;
+    background: var(--text);
+    position: absolute;
+    left: 0; right: 0;
+    transition: 0.25s;
+  }
+  .nav-toggle span { top: 9px; }
+  .nav-toggle span::before { top: -7px; }
+  .nav-toggle span::after { top: 7px; }
+  
+  /* Sections */
+  .section { padding: 7rem 0; }
+  .section-dark { background: var(--bg-elevated); }
+  
+  .section-title {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 2.75rem;
+  }
+  
+  .subsection-title {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    margin-top: 2.5rem;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 3rem 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+  
+  .footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .footer-social a { color: var(--text-muted); transition: color 0.2s; }
+  .footer-social a:hover { color: var(--text); }
+  .footer-social svg { display: block; }
+  
+  /* Responsive */
+  @media (max-width: 850px) {
+    .nav {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0; right: 0;
+      background: var(--bg);
+      flex-direction: column;
+      padding: 1.75rem 2rem;
+      gap: 1.25rem;
+    }
+    .nav.open { display: flex; }
+    .nav-toggle { display: block; }
+    .site-header { padding: 1.25rem 1.5rem; }
+  }

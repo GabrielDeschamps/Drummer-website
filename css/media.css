@@ -1,0 +1,25 @@
+.media-wall {
+    columns: 4 200px;
+    column-gap: 0.5rem;
+    margin-top: 1rem;
+    width: min(100% - 3rem, 1400px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .media-tile {
+    break-inside: avoid;
+    margin-bottom: 0.65rem;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #111;
+  }
+  
+  .media-tile img { width: 100%; height: auto; display: block; }
+  
+  @media (max-width: 1200px) { .media-wall { columns: 3 180px; } }
+  @media (max-width: 800px) { .media-wall { columns: 2 160px; } }
+  @media (max-width: 550px) {
+    .media-wall { columns: 2 130px; column-gap: 0.5rem; }
+    .media-tile { margin-bottom: 0.5rem; }
+  }
