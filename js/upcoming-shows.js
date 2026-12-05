@@ -46,6 +46,12 @@ const upcomingShows = [
     ticketLink: "#"
   },
   {
+    date: "13 MAR 2027",
+    band: "Cyclone",
+    location: "Zik Zak • Ittre, BE",
+    ticketLink: "#"
+  },
+  {
     date: "17 APR 2027",
     band: "Cyclone",
     location: "Thrash Speed Burn • Oberhausen, DE",
@@ -61,6 +67,48 @@ const upcomingShows = [
     date: "14 MAY 2027",
     band: "Cyclone",
     location: "Newcastle, ENG",
+    ticketLink: "#"
+  },
+  {
+    date: "22 MAY 2027",
+    band: "Cyclone",
+    location: "Bastion 5 • Dendermonde, BE",
+    ticketLink: "#"
+  },
+  {
+    date: "29 MAY 2027",
+    band: "Brave Murder Night",
+    location: "Bastion 5 • Dendermonde, BE",
+    ticketLink: "#"
+  },
+  {
+    date: "8 JUL 2027",
+    band: "Cyclone",
+    location: "tba",
+    ticketLink: "#"
+  },
+  {
+    date: "25 SEP 2027",
+    band: "Cyclone",
+    location: "tba",
+    ticketLink: "#"
+  },
+  {
+    date: "7 NOV 2027",
+    band: "Cyclone",
+    location: "tba",
+    ticketLink: "#"
+  },
+  {
+    date: "13 NOV 2027",
+    band: "Cyclone",
+    location: "tba",
+    ticketLink: "#"
+  },
+  {
+    date: "4 DEC 2027",
+    band: "Cyclone",
+    location: "tba",
     ticketLink: "#"
   }
 ];
