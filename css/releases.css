@@ -2,7 +2,7 @@
   content: '';
   position: fixed;
   inset: 0;
-  background-image: url('../images/Charcoal%20Grain.png');
+  background-image: url('../images/Charcoal%20Grain.jpg');
   background-size: cover;
   background-repeat: no-repeat;
   opacity: .35;
@@ -153,14 +153,28 @@
 }
 
 /* Responsive */
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .releases-wall {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1rem;
+    width: min(100% - 1.5rem, 1320px);
   }
 }
 
-@media (max-width: 500px) {
+@media (max-width: 420px) {
   .releases-wall {
-    grid-template-columns: 1fr;
+    gap: 1.25rem 0.75rem;
   }
+
+  .release-band { font-size: 0.82rem; }
+  .release-album { font-size: 0.78rem; }
+}
+
+@media (max-width: 700px) {
+  .lightbox { padding: 1rem; }
+  .lightbox-close {
+    top: max(0.4rem, env(safe-area-inset-top));
+    right: 0.65rem;
+  }
+  .lightbox-content img { max-height: 68svh; }
 }

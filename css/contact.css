@@ -1,12 +1,20 @@
 .contact-page {
-    height: 100vh;
+    min-height: 100vh;
+    min-height: 100svh;
+    height: auto;
     display: flex;
     flex-direction: column;
-    background-image: url('../images/studio-time.png');
+    background-image: url('../images/studio-time.jpg');
     background-size: cover;
     background-position: center 30%;
     background-repeat: no-repeat;
     position: relative;
+  }
+
+  .page-title {
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
   }
   
   .contact-main {
@@ -16,10 +24,12 @@
   }
   
   .contact-page .container {
-    width: 100%;
-    max-width: none;
-    padding-left: 15rem;
-    padding-right: 3rem;
+    width: min(100% - 2.5rem, 520px);
+    max-width: 520px;
+    margin-left: clamp(1.25rem, 14vw, 15rem);
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
   }
   
   .contact-intro {
@@ -75,8 +85,6 @@
   .contact-page footer { margin-top: auto; padding: 1.5rem 0; }
   .contact-page footer .container {
     text-align: left;
-    padding-left: 15rem;
-    padding-right: 3rem;
     padding-bottom: 2rem;
   }
 
@@ -94,6 +102,7 @@
     color: var(--text-muted);
     font-size: 0.95rem;
     transition: color 0.2s;
+    overflow-wrap: anywhere;
   }
   
   .contact-link:hover {
@@ -105,16 +114,72 @@
   }
 
   @media (max-width: 850px) {
-    #contactcontainer {
-      padding-left: 100px;
-    }
-
-    #contact-footer-container {
-      padding-left: 100px;
+    html:has(body.contact-page) {
+      height: 100%;
+      overflow: hidden;
     }
 
     .contact-page {
-      background-image: url('../images/scavenger studio 2 edit.png');
-      background-position: 10% 30%;
+      height: 100svh;
+      height: 100dvh;
+      min-height: 0;
+      max-height: 100dvh;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background-image: url('../images/scavenger studio 2 edit.jpg');
+      background-position: center 22%;
+    }
+
+    /* Stay with the visible page. Fixed positioning on iPhone sits under the browser bar. */
+    .contact-page .site-header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+    }
+
+    .contact-page::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: linear-gradient(to top, rgba(12,14,16,0.92) 0%, rgba(12,14,16,0.55) 42%, rgba(12,14,16,0.28) 100%);
+    }
+
+    .contact-main,
+    .contact-page footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-main {
+      align-items: center;
+      justify-content: center;
+      padding-top: 4.25rem;
+      padding-bottom: 0.5rem;
+    }
+
+    .contact-intro {
+      margin: 0.85rem 0 0;
+    }
+
+    .contact-links {
+      margin-top: 1.15rem;
+    }
+
+    .contact-page .container,
+    .contact-page footer .container {
+      width: min(100% - 2.5rem, 520px);
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    .contact-page footer {
+      padding: 0.35rem 0 calc(0.85rem + env(safe-area-inset-bottom));
+    }
+
+    .contact-page footer .container {
+      text-align: center;
+      padding-bottom: 0;
     }
 }

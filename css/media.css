@@ -20,6 +20,10 @@
   @media (max-width: 1200px) { .media-wall { columns: 3 180px; } }
   @media (max-width: 800px) { .media-wall { columns: 2 160px; } }
   @media (max-width: 550px) {
-    .media-wall { columns: 2 130px; column-gap: 0.5rem; }
-    .media-tile { margin-bottom: 0.5rem; }
+    .media-wall {
+      columns: 2 120px;
+      column-gap: 0.4rem;
+      width: min(100% - 1rem, 1400px);
+    }
+    .media-tile { margin-bottom: 0.4rem; }
   }

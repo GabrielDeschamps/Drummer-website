@@ -25,17 +25,18 @@
   
   .show-row {
     display: grid;
-    grid-template-columns: 140px 1fr auto;
+    grid-template-columns: minmax(6.5rem, 9rem) minmax(0, 1fr) auto;
     align-items: center;
-    gap: 2rem;
+    gap: 1rem 1.5rem;
     padding: 1.6rem 0;
     border-top: 1px solid var(--border);
   }
   
   .show-row:last-child { border-bottom: none; }
+  .show-info { min-width: 0; }
   .show-date { font-size: 0.85rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; }
-  .show-venue { font-size: 1.15rem; font-weight: 600; text-transform: uppercase; }
-  .show-location { font-size: 0.9rem; color: var(--text-muted); }
+  .show-venue { font-size: 1.15rem; font-weight: 600; text-transform: uppercase; overflow-wrap: anywhere; }
+  .show-location { font-size: 0.9rem; color: var(--text-muted); overflow-wrap: anywhere; }
   
   .btn-tickets {
     font-size: 0.75rem;
@@ -193,26 +194,67 @@
 }
   
   @media (max-width: 700px) {
-    .show-row { grid-template-columns: 1fr; gap: 0.75rem; }
-    .poster-wall { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 6px; }
+    .show-row {
+      grid-template-columns: 1fr;
+      gap: 0.3rem;
+      padding: 1.15rem 0;
+    }
+    .btn-tickets { justify-self: start; margin-top: 0.35rem; }
+    .poster-wall {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      width: min(100% - 1rem, 1600px);
+    }
+    .section:first-of-type { padding-top: 2rem; }
+    .section-dark .subsection-title {
+      margin-top: 0;
+      margin-bottom: 1.75rem;
+    }
+    .lightbox { padding: 1rem; }
+    .lightbox-close {
+      top: max(0.4rem, env(safe-area-inset-top));
+      right: 0.65rem;
+    }
+    .lightbox-content img { max-height: 68svh; }
+    .lightbox-caption { margin-top: 0.75rem; }
+    .poster-tile::after {
+      opacity: 1;
+      background: linear-gradient(to top, rgba(0,0,0,0.82) 0%, transparent 46%);
+    }
+    .poster-tile .poster-overlay {
+      opacity: 1;
+      transform: none;
+      padding: 0.55rem 0.45rem;
+    }
+    .poster-name { font-size: 0.72rem; font-weight: 600; line-height: 1.2; }
+    .poster-year { font-size: 0.68rem; opacity: 0.85; }
   }
 
   @media (max-width: 850px) {
   .shows-hero {
-    height: 50vh;
+    height: 42vh;
+    min-height: 200px;
   }
 
   #showssection {
-    padding-top: 0px;
+    padding-top: 0;
   }
 
   .shows-hero-bg {
-    display: none;
-  }
-
-  .shows-hero {
-    background-image: url('../images/ironmask alcatraz edit-3.png');
-    background-size: 140%;
-    background-position: center 30%;
+    object-position: center 32%;
   }
 }
+
+  @media (hover: none) {
+    .poster-tile::after {
+      opacity: 1;
+      background: linear-gradient(to top, rgba(0,0,0,0.82) 0%, transparent 46%);
+    }
+    .poster-tile .poster-overlay {
+      opacity: 1;
+      transform: none;
+      padding: 0.55rem 0.45rem;
+    }
+    .poster-name { font-size: 0.72rem; font-weight: 600; line-height: 1.2; }
+    .poster-year { font-size: 0.68rem; opacity: 0.85; }
+  }

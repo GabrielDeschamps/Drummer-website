@@ -1,6 +1,7 @@
 .hero {
     position: relative;
     min-height: 100vh;
+    min-height: 100svh;
     display: grid;
     place-items: center start;
     overflow: hidden;
@@ -24,8 +25,8 @@
   .hero-content {
     position: relative;
     z-index: 2;
-    padding: 0 7.5rem;
-    max-width: 700px;
+    padding: 0 clamp(1.25rem, 8vw, 7.5rem);
+    max-width: min(700px, 100%);
   }
   
   .hero-content h1 {
@@ -60,19 +61,39 @@
 
   @media (max-width: 850px) {
     .hero {
-      place-items: start start;
+      place-items: end start;
     }
 
     .hero-content {
-      padding-top: 120px;
+      padding: 5.5rem 1.25rem 2.75rem;
     }
 
-    .hero-content h1 br {
-      content: " ";
-      display: inline;
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 13vw, 4rem);
+    }
+
+    .hero-content p {
+      font-size: 1rem;
     }
 
     .hero-bg {
-      object-position: 55% 50%;   /* lower first value = more to the left */
+      object-position: 58% 40%;
+    }
+
+    .section-header {
+      align-items: flex-start;
+      margin-bottom: 1.5rem;
+    }
+}
+
+  @media (max-width: 850px) and (max-height: 500px) {
+    .hero-content {
+      padding-top: 4.25rem;
+      padding-bottom: 1.5rem;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2rem, 8vw, 2.8rem);
+      margin-bottom: 0.4rem;
     }
 }

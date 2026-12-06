@@ -7,8 +7,8 @@ const mediaImages = [
     { image: "images/media/Alcatraz Iron Mask b.jpg", alt: "Iron Mask at Alcatraz" },
     { image: "images/media/Alcatraz Iron Mask.jpg", alt: "Iron Mask at Alcatraz" },
     { image: "images/media/Botanique.jpg", alt: "Botanique" },
-    { image: "images/media/ChatGPT botaniqur la muerte.png", alt: "La Muerte" },
-    { image: "images/media/ChatGPT.png", alt: "Photo" },
+    { image: "images/media/ChatGPT botaniqur la muerte.jpg", alt: "La Muerte" },
+    { image: "images/media/ChatGPT.jpg", alt: "Photo" },
     { image: "images/media/cyclone casino-2.JPG", alt: "Cyclone" },
     { image: "images/media/D409745D-84EF-4DE3-B50D-EDFB51DD32A2.jpg", alt: "Live" },
     { image: "images/media/D1706678-F73E-4F34-9BFF-D65C7BBB9C9F.jpg", alt: "Studio" },
@@ -19,7 +19,7 @@ const mediaImages = [
     { image: "images/media/im b.jpg", alt: "Photo" },
     { image: "images/media/im c.jpg", alt: "Photo" },
     { image: "images/media/im d.JPG", alt: "Photo" },
-    { image: "images/media/im e.png", alt: "Photo" },
+    { image: "images/media/im e.jpg", alt: "Photo" },
     { image: "images/media/ironmask alcatraz.jpg", alt: "Iron Mask at Alcatraz" },
     { image: "images/media/kug drum rec c.jpg", alt: "Drum recording" },
     { image: "images/media/kug drum rec.jpg", alt: "Drum recording" },
@@ -35,5 +35,5 @@ const mediaImages = [
     { image: "images/media/TDR - Splintertime 2025 3.jpg", alt: "The Dead Run" },
     { image: "images/media/TDR - Splintertime 2025.jpg", alt: "The Dead Run" },
     { image: "images/media/trix a.JPG", alt: "Trix" },
-    { image: "images/media/trix-me.png", alt: "Trix" }
+    { image: "images/media/trix-me.jpg", alt: "Trix" }
   ];

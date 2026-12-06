@@ -27,6 +27,6 @@ const releases = [
         bandname: "Primevil",
         albumname: "Primevil EP",
         year: "2018",
-        image: "images/releases/Primevil EP.png"
+        image: "images/releases/Primevil EP.jpg"
     }
   ];
