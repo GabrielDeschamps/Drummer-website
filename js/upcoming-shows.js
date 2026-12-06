@@ -4,12 +4,6 @@
 
 const upcomingShows = [
   {
-    date: "5 DEC 2026",
-    band: "Brave Murder Night (Katatonia Tribute)",
-    location: "Gruut Lawijt Winter Edition • Ghent, BE",
-    ticketLink: "https://fb.me/e/5kmmE6OV8"
-  },
-  {
     date: "6 DEC 2026",
     band: "Cyclone",
     location: "Club Hell • Diest, BE",
