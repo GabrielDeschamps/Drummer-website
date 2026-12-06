@@ -4,12 +4,6 @@
 
 const upcomingShows = [
   {
-    date: "6 DEC 2026",
-    band: "Cyclone",
-    location: "Club Hell • Diest, BE",
-    ticketLink: "https://fb.me/e/9lC5xnNMz"
-  },
-  {
     date: "12 DEC 2026",
     band: "Cyclone",
     location: "Once A Punk Fest • Aarschot, BE",
