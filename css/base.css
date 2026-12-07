@@ -155,6 +155,42 @@
     margin-top: 2.5rem;
   }
   
+  /* Night sky: under the hero (or from the top) through the footer */
+  .has-night-sky { position: relative; }
+
+  .night-sky {
+    position: absolute;
+    left: 0;
+    right: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background: #000;
+  }
+
+  .contact-page .night-sky {
+    background: transparent;
+  }
+
+  .night-sky-layer {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+  }
+
+  .has-night-sky main,
+  .has-night-sky footer {
+    position: relative;
+    z-index: 1;
+  }
+
+  .has-night-sky #shows,
+  .has-night-sky .section-dark,
+  .has-night-sky .projects-section {
+    background: transparent;
+  }
+
   /* Footer */
   footer {
     padding: 3rem 0;

@@ -13,12 +13,16 @@
     height: 100%;
     object-fit: cover;
     object-position: center 40%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
   }
   
   .shows-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(12,14,16,0.75) 0%, rgba(12,14,16,0.25) 50%, rgba(12,14,16,0.4) 100%);
+    background: linear-gradient(to top, transparent 0%, rgba(0,0,0,0.2) 48%, rgba(0,0,0,0.38) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
   }
   
   .shows-list { display: flex; flex-direction: column; }

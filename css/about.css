@@ -2,10 +2,6 @@
     height: 100vh;
     display: flex;
     flex-direction: column;
-    background-image: url('../images/TDR\ -\ Splintertime\ 2025\ edit-3.jpg');
-    background-size: cover;
-    background-position: center 30%;
-    background-repeat: no-repeat;
     position: relative;
   }
 
@@ -15,6 +11,20 @@
   min-height: 480px;
   max-height: 775px;
   overflow: hidden;
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('../images/TDR\ -\ Splintertime\ 2025\ edit-3.jpg');
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
 }
 
 .about-hero-image {
@@ -38,6 +48,7 @@
 
   .about-hero-content {
     position: absolute;
+    z-index: 1;
     right: clamp(1.25rem, 4vw, 5rem);
     top: 50%;
     transform: translateY(-50%);
@@ -119,10 +130,13 @@
     max-height: none;
     display: flex;
     align-items: flex-end;
-    background-image: url('../images/TDR - Splintertime 2025 2 edit small.jpg');
-    background-size: cover;
-    background-position: center 28%;
+    background-image: none;
     padding: 5.5rem 1.25rem 0;
+  }
+
+  .about-hero::before {
+    background-image: url('../images/TDR - Splintertime 2025 2 edit small.jpg');
+    background-position: center 28%;
   }
 
   .about-hero-content {
@@ -133,7 +147,7 @@
     margin-inline: auto;
     padding: 4.5rem 0.25rem 1.5rem;
     text-align: left;
-    background: linear-gradient(to top, rgba(12,14,16,0.97) 0%, rgba(12,14,16,0.78) 48%, rgba(12,14,16,0) 100%);
+    background: linear-gradient(to top, transparent 0%, rgba(0,0,0,0.72) 36%, rgba(0,0,0,0.35) 68%, transparent 100%);
   }
 
   .about-text {

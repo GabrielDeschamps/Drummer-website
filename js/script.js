@@ -176,11 +176,180 @@ function setActiveNav() {
   });
 }
 
+// ========== NIGHT SKY ==========
+function initNightSky() {
+  const start = document.querySelector('.about-hero, .shows-hero')
+    || document.querySelector('.projects-section')
+    || document.querySelector('main')
+    || document.querySelector('footer');
+  if (!start) return;
+
+  document.body.classList.add('has-night-sky');
+
+  const sky = document.createElement('div');
+  sky.className = 'night-sky';
+  sky.setAttribute('aria-hidden', 'true');
+
+  const specs = [
+    { density: 95, min: 0.35, max: 0.75, shift: 0.55, seed: 140, speed: [4, 9] },
+    { density: 46, min: 0.5, max: 1.05, shift: 1, seed: 70, speed: [6, 13] },
+    { density: 16, min: 0.7, max: 1.3, shift: 1.6, seed: 28, speed: [8, 16] },
+  ];
+
+  const layers = specs.map((spec) => {
+    const canvas = document.createElement('canvas');
+    canvas.className = 'night-sky-layer';
+    sky.appendChild(canvas);
+    return { canvas, spec, particles: [], width: 0, height: 0 };
+  });
+
+  document.body.prepend(sky);
+
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canTrack = window.matchMedia('(hover: hover) and (pointer: fine)').matches && !reduced;
+
+  function makeParticles(spec, width, height) {
+    const count = Math.max(10, Math.round(spec.density * width * height / 1e6));
+    let seed = spec.seed * 97 + width + height;
+    const rand = () => {
+      seed = (seed * 16807) % 2147483647;
+      return (seed - 1) / 2147483646;
+    };
+    const particles = [];
+    for (let i = 0; i < count; i += 1) {
+      const angle = rand() * Math.PI * 2;
+      const speed = spec.speed[0] + rand() * (spec.speed[1] - spec.speed[0]);
+      particles.push({
+        x: rand() * width,
+        y: rand() * height,
+        r: spec.min + rand() * (spec.max - spec.min),
+        alpha: (0.35 + rand() * 0.65) * 0.55,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed,
+        phase: rand() * Math.PI * 2,
+        twinkle: 0.35 + rand() * 0.9,
+        cool: rand() > 0.82,
+      });
+    }
+    return particles;
+  }
+
+  function placeSky() {
+    const top = Math.round(start.getBoundingClientRect().top + window.scrollY);
+    let bottom = 0;
+    [...document.body.children].forEach((el) => {
+      if (el === sky || el.tagName === 'SCRIPT') return;
+      bottom = Math.max(bottom, el.getBoundingClientRect().bottom + window.scrollY);
+    });
+    sky.style.top = `${top}px`;
+    sky.style.height = `${Math.max(0, Math.round(bottom) - top)}px`;
+  }
+
+  function viewBox() {
+    const skyH = sky.clientHeight;
+    const height = Math.max(1, Math.min(window.innerHeight, skyH || window.innerHeight));
+    const skyTop = sky.getBoundingClientRect().top;
+    let top = Math.max(0, -skyTop);
+    const maxTop = Math.max(0, skyH - height);
+    if (top > maxTop) top = maxTop;
+    return { top, height, width: Math.max(1, sky.clientWidth) };
+  }
+
+  function fit(layer, width, height) {
+    if (layer.width === width && layer.height === height) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    layer.canvas.width = Math.round(width * dpr);
+    layer.canvas.height = Math.round(height * dpr);
+    layer.canvas.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
+    layer.width = width;
+    layer.height = height;
+    layer.particles = makeParticles(layer.spec, width, height);
+  }
+
+  function draw(layer, dt, time, pushX, pushY) {
+    const { canvas, spec, particles, width, height } = layer;
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0, 0, width, height);
+    const mx = pushX * spec.shift;
+    const my = pushY * spec.shift;
+    particles.forEach((particle) => {
+      if (dt) {
+        particle.x += (particle.vx + mx) * dt;
+        particle.y += (particle.vy + my) * dt;
+        if (particle.x < 0) particle.x += width;
+        else if (particle.x >= width) particle.x -= width;
+        if (particle.y < 0) particle.y += height;
+        else if (particle.y >= height) particle.y -= height;
+      }
+      const flicker = reduced ? 1 : 0.82 + 0.18 * Math.sin(time * particle.twinkle + particle.phase);
+      const alpha = particle.alpha * flicker;
+      ctx.fillStyle = particle.cool
+        ? `rgba(186, 206, 224, ${alpha})`
+        : `rgba(236, 238, 242, ${alpha})`;
+      ctx.beginPath();
+      ctx.arc(particle.x, particle.y, particle.r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  }
+
+  let pushX = 0;
+  let pushY = 0;
+  let lastMouseX = null;
+  let lastMouseY = null;
+  let lastTime = 0;
+  let frameId = 0;
+
+  function frame(now) {
+    const dt = lastTime ? Math.min(0.05, (now - lastTime) / 1000) : 0;
+    lastTime = now;
+    if (dt) {
+      pushX *= 0.94;
+      pushY *= 0.94;
+    }
+    placeSky();
+    const box = viewBox();
+    layers.forEach((layer) => {
+      layer.canvas.style.top = `${box.top}px`;
+      layer.canvas.style.height = `${box.height}px`;
+      fit(layer, box.width, box.height);
+      draw(layer, reduced ? 0 : dt, now / 1000, pushX, pushY);
+    });
+    if (!reduced) frameId = requestAnimationFrame(frame);
+  }
+
+  frame(performance.now());
+  document.addEventListener('visibilitychange', () => {
+    if (reduced) return;
+    if (document.hidden) {
+      cancelAnimationFrame(frameId);
+      frameId = 0;
+      return;
+    }
+    lastTime = 0;
+    frameId = requestAnimationFrame(frame);
+  });
+
+  if (!canTrack) return;
+
+  window.addEventListener('pointermove', (event) => {
+    if (event.pointerType && event.pointerType !== 'mouse') return;
+    if (lastMouseX !== null) {
+      const dx = event.clientX - lastMouseX;
+      const dy = event.clientY - lastMouseY;
+      pushX = Math.max(-36, Math.min(36, pushX - dx * 0.7));
+      pushY = Math.max(-36, Math.min(36, pushY - dy * 0.7));
+    }
+    lastMouseX = event.clientX;
+    lastMouseY = event.clientY;
+  });
+}
+
 // ========== INIT ==========
 document.addEventListener('DOMContentLoaded', async () => {
   await loadNav();
   setActiveNav();
   renderUpcomingShows('upcoming-shows');
+  initNightSky();
   renderPosterWall('poster-wall');
   renderProjects('projects-list');
   renderMediaWall('media-wall');
