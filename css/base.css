@@ -127,9 +127,11 @@
     content: '';
     display: block;
     height: 1.5px;
+    width: 66.666%;
     background: var(--text);
     position: absolute;
-    left: 0; right: 0;
+    left: 50%;
+    transform: translateX(-50%);
     transition: 0.25s;
   }
   .nav-toggle span { top: 50%; }
