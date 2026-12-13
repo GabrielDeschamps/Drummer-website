@@ -33,11 +33,11 @@ function renderUpcomingShows(containerId) {
       <div class="show-info">
         <div class="show-venue">${show.band}</div>
         <div class="show-location">${show.location}</div>
+        ${show.ticketLink && show.ticketLink !== '#'
+          ? `<a href="${show.ticketLink}" class="btn-tickets" target="_blank" rel="noopener" aria-label="More info">i</a>`
+          : `<span class="btn-tickets disabled" aria-hidden="true">i</span>`
+        }
       </div>
-      ${show.ticketLink && show.ticketLink !== '#' 
-        ? `<a href="${show.ticketLink}" class="btn-tickets" target="_blank" rel="noopener">More info</a>`
-        : `<span class="btn-tickets disabled">More info</span>`
-      }
     </div>
   `).join('');
 }
