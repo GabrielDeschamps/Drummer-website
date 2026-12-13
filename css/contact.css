@@ -40,6 +40,10 @@
   .contact-intro h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.5rem; }
   .contact-intro h3 + h3 { margin-top: 1.5rem; }
   .contact-intro p { color: var(--text-muted); }
+
+  .contact-break {
+    display: none;
+  }
   
   .contact-form-wrapper { max-width: 420px; }
   
@@ -119,20 +123,13 @@
   }
 
   @media (max-width: 850px) {
-    html:has(body.contact-page) {
-      height: 100%;
-      overflow: hidden;
-    }
-
     .contact-page {
-      height: 100svh;
-      height: 100dvh;
-      min-height: 0;
-      max-height: 100dvh;
-      overflow: hidden;
-      overscroll-behavior: none;
+      min-height: 100svh;
+      min-height: 100dvh;
+      height: auto;
       background-image: url('../images/scavenger studio 2 edit.jpg');
-      background-position: center 22%;
+      /* Shift right so the face sits more in frame on narrow screens */
+      background-position: 68% 22%;
     }
 
     /* Stay with the visible page. Fixed positioning on iPhone sits under the browser bar. */
@@ -144,8 +141,7 @@
     }
 
     .contact-page .night-sky {
-      -webkit-mask-image: linear-gradient(to top, #000 0%, #000 16%, transparent 48%);
-      mask-image: linear-gradient(to top, #000 0%, #000 16%, transparent 48%);
+      display: none;
     }
 
     .contact-page::before {
@@ -163,18 +159,30 @@
     }
 
     .contact-main {
-      align-items: center;
-      justify-content: center;
-      padding-top: 4.25rem;
-      padding-bottom: 0.5rem;
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      padding-top: 7.5rem;
+      padding-bottom: 0;
+    }
+
+    .contact-break {
+      display: inline;
     }
 
     .contact-intro {
-      margin: 0.85rem 0 0;
+      width: fit-content;
+      max-width: min(100%, 22rem);
+      margin-block: auto;
+      margin-inline: auto;
+      text-align: left;
     }
 
-    .contact-links {
-      margin-top: 1.15rem;
+    .contact-intro p {
+      margin: 0;
+      line-height: 1.55;
     }
 
     .contact-page .container,
@@ -184,8 +192,37 @@
       margin-inline: auto;
     }
 
+    .contact-page .contact-main > .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 0;
+      text-align: center;
+    }
+
+    .contact-page .page-title {
+      width: min(100%, 17.5rem);
+      flex-shrink: 0;
+    }
+
+    .contact-form-wrapper {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: none;
+      margin-bottom: auto;
+    }
+
+    .contact-links {
+      margin-top: 0;
+      width: fit-content;
+    }
+
     .contact-page footer {
-      padding: 0.35rem 0 calc(0.85rem + env(safe-area-inset-bottom));
+      margin-top: auto;
+      padding: 3rem 0 calc(3rem + env(safe-area-inset-bottom));
     }
 
     .contact-page footer .container {
