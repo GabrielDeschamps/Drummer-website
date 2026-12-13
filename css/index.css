@@ -65,7 +65,7 @@
     }
 
     .hero-content {
-      padding: 5.5rem 1.25rem 2.75rem;
+      padding: 5.5rem var(--page-gutter) 2.75rem;
     }
 
     .hero-content h1 {
@@ -77,7 +77,8 @@
     }
 
     .hero-bg {
-      object-position: 58% 40%;
+      /* Shift crop left so the face sits clearer in the phone frame */
+      object-position: 72% 40%;
     }
 
     .section-header {

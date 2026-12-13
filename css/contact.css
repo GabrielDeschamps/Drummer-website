@@ -179,7 +179,7 @@
 
     .contact-page .container,
     .contact-page footer .container {
-      width: min(100% - 2.5rem, 520px);
+      width: min(100% - (2 * var(--page-gutter, 1.25rem)), 520px);
       max-width: 520px;
       margin-inline: auto;
     }

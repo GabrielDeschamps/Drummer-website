@@ -157,7 +157,7 @@
   .releases-wall {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.75rem 1rem;
-    width: min(100% - 1.5rem, 1320px);
+    width: min(100% - (2 * var(--page-gutter, 1.25rem)), 1320px);
   }
 }
 
