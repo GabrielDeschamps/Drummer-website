@@ -29,8 +29,8 @@
   
   .show-row {
     display: grid;
-    grid-template-columns: minmax(6.5rem, 9rem) minmax(0, 1fr);
-    align-items: start;
+    grid-template-columns: minmax(6.5rem, 9rem) minmax(0, 1fr) auto;
+    align-items: center;
     gap: 1rem 1.5rem;
     padding: 1.6rem 0;
     border-top: 1px solid var(--border);
@@ -43,29 +43,21 @@
   .show-location { font-size: 0.9rem; color: var(--text-muted); overflow-wrap: anywhere; }
   
   .btn-tickets {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 1.35rem;
-    height: 1.35rem;
-    margin-top: 0.55rem;
-    padding: 0;
-    border: 1.5px solid var(--text-muted);
-    border-radius: 50%;
-    color: var(--text-muted);
-    font-size: 0.72rem;
-    font-weight: 600;
-    font-style: normal;
-    font-family: inherit;
-    letter-spacing: 0;
-    text-transform: none;
-    line-height: 1;
-    transition: color 0.2s ease, border-color 0.2s ease;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.6rem 1.3rem;
+    color: inherit;
+    transition: opacity 0.2s ease;
   }
 
   a.btn-tickets:hover {
-    color: var(--text);
-    border-color: var(--text);
+    opacity: 0.75;
+  }
+
+  .btn-tickets-icon {
+    display: none;
   }
   
   .poster-wall {
@@ -221,7 +213,39 @@
       gap: 0.3rem;
       padding: 1.15rem 0;
     }
-    .btn-tickets { margin-top: 0.45rem; }
+
+    .btn-tickets {
+      justify-self: start;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.35rem;
+      height: 1.35rem;
+      margin-top: 0.45rem;
+      padding: 0;
+      border: 1.5px solid var(--text-muted);
+      border-radius: 50%;
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0;
+      text-transform: none;
+      line-height: 1;
+    }
+
+    a.btn-tickets:hover {
+      opacity: 1;
+      color: var(--text);
+      border-color: var(--text);
+    }
+
+    .btn-tickets-label {
+      display: none;
+    }
+
+    .btn-tickets-icon {
+      display: inline;
+    }
     .poster-wall {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 6px;
