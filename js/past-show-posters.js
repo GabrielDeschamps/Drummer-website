@@ -26,7 +26,7 @@ const pastPosters = [
   { image: "images/posters/Cyclone x Mindwars 2024.jpg", name: "Cyclone", year: "2024" },
   { image: "images/posters/Huggins awakening 2024.webp", name: "Scavenger", year: "2024" },
   { image: "images/posters/Leegems Metalfest 2024.jpg", name: "Scavenger", year: "2024" },
-  { image: "images/posters/Midnight-EU-Tour-2024.jpg", name: "Cyclone", year: "2024" },
+  { image: "images/posters/Midnight-EU-Tour-2024.png", name: "Cyclone", year: "2024" },
   { image: "images/posters/No Playback Festival 2024.jpg", name: "Cyclone", year: "2024" },
   { image: "images/posters/cyclone-missing/Welcome To Hell 2024.jpg", name: "Cyclone", year: "2024" },
   { image: "images/posters/Oilsjt Omploft 2024.jpg", name: "Cyclone", year: "2024" },
