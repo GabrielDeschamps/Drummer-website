@@ -4,12 +4,6 @@
 
 const upcomingShows = [
   {
-    date: "12 DEC 2026",
-    band: "Cyclone",
-    location: "Once A Punk Fest • Aarschot, BE",
-    ticketLink: "https://fb.me/e/8yBg5OUpe"
-  },
-  {
     date: "19 DEC 2026",
     band: "Kludde",
     location: "Catacombfest Winter • Wilrijk, BE",
