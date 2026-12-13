@@ -40,6 +40,10 @@
   .contact-intro h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.5rem; }
   .contact-intro h3 + h3 { margin-top: 1.5rem; }
   .contact-intro p { color: var(--text-muted); }
+
+  .contact-break {
+    display: none;
+  }
   
   .contact-form-wrapper { max-width: 420px; }
   
@@ -164,15 +168,20 @@
       padding-bottom: 0;
     }
 
+    .contact-break {
+      display: inline;
+    }
+
     .contact-intro {
-      width: min(100%, 17.5rem);
-      max-width: 17.5rem;
+      width: fit-content;
+      max-width: min(100%, 22rem);
       margin: 0.85rem auto 0;
       text-align: center;
     }
 
     .contact-intro p {
-      text-wrap: pretty;
+      margin: 0;
+      line-height: 1.55;
     }
 
     .contact-page .container,
