@@ -244,8 +244,8 @@
 
     .btn-tickets-fb-icon {
       display: block;
-      width: 1.05rem;
-      height: 1.05rem;
+      width: 1.26rem;
+      height: 1.26rem;
     }
     .poster-wall {
       grid-template-columns: repeat(3, minmax(0, 1fr));
