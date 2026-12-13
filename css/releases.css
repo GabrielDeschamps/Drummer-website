@@ -23,9 +23,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 4rem 2rem;
   margin-top: 1.5rem;
-  width: min(100% - 3rem, 1320px);
-  margin-left: auto;
-  margin-right: auto;
+  width: 100%;
 }
 
 .release-tile {
@@ -157,7 +155,6 @@
   .releases-wall {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.75rem 1rem;
-    width: min(100% - (2 * var(--page-gutter, 1.25rem)), 1320px);
   }
 }
 
