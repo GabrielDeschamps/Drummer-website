@@ -155,7 +155,7 @@
     }
 
     .contact-main {
-      flex: 0 1 auto;
+      flex: 1 1 auto;
       align-items: flex-start;
       justify-content: flex-start;
       padding-top: 5.25rem;
@@ -178,8 +178,8 @@
     }
 
     .contact-page footer {
-      margin-top: 2.75rem;
-      padding: 0 0 calc(1.5rem + env(safe-area-inset-bottom));
+      margin-top: auto;
+      padding: 3rem 0 calc(3rem + env(safe-area-inset-bottom));
     }
 
     .contact-page footer .container {
