@@ -219,24 +219,16 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 1.35rem;
-      height: 1.35rem;
       margin-top: 0.45rem;
       padding: 0;
-      border: 1.5px solid var(--text-muted);
-      border-radius: 50%;
+      border: 0;
       color: var(--text-muted);
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0;
-      text-transform: none;
-      line-height: 1;
+      line-height: 0;
     }
 
     a.btn-tickets:hover {
       opacity: 1;
       color: var(--text);
-      border-color: var(--text);
     }
 
     .btn-tickets-label {
@@ -252,8 +244,8 @@
 
     .btn-tickets-fb-icon {
       display: block;
-      width: 0.72rem;
-      height: 0.72rem;
+      width: 1.05rem;
+      height: 1.05rem;
     }
     .poster-wall {
       grid-template-columns: repeat(3, minmax(0, 1fr));
