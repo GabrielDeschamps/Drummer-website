@@ -165,7 +165,14 @@
     }
 
     .contact-intro {
-      margin: 0.85rem 0 0;
+      width: min(100%, 17.5rem);
+      max-width: 17.5rem;
+      margin: 0.85rem auto 0;
+      text-align: center;
+    }
+
+    .contact-intro p {
+      text-wrap: pretty;
     }
 
     .contact-page .container,
@@ -179,7 +186,13 @@
       flex: 1;
       display: flex;
       flex-direction: column;
+      align-items: center;
       min-height: 0;
+      text-align: center;
+    }
+
+    .contact-page .page-title {
+      width: min(100%, 17.5rem);
     }
 
     .contact-form-wrapper {
