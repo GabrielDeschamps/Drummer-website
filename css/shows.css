@@ -80,7 +80,12 @@
   }
   
   .poster-tile img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 0.45s ease; }
+  .poster-tile img[src*="Midnight-EU-Tour-2024"] {
+    transform: scale(1.06);
+    transform-origin: center center;
+  }
   .poster-tile:hover img { transform: scale(1.04); }
+  .poster-tile:hover img[src*="Midnight-EU-Tour-2024"] { transform: scale(1.1); }
   
   .poster-tile::after {
     content: '';
