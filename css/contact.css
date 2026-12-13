@@ -176,7 +176,7 @@
       width: fit-content;
       max-width: min(100%, 22rem);
       margin: 0.85rem auto 0;
-      text-align: center;
+      text-align: left;
     }
 
     .contact-intro p {
