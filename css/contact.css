@@ -124,7 +124,8 @@
       min-height: 100dvh;
       height: auto;
       background-image: url('../images/scavenger studio 2 edit.jpg');
-      background-position: center 22%;
+      /* Shift right so the face sits more in frame on narrow screens */
+      background-position: 68% 22%;
     }
 
     /* Stay with the visible page. Fixed positioning on iPhone sits under the browser bar. */
@@ -136,8 +137,7 @@
     }
 
     .contact-page .night-sky {
-      -webkit-mask-image: linear-gradient(to top, #000 0%, #000 16%, transparent 48%);
-      mask-image: linear-gradient(to top, #000 0%, #000 16%, transparent 48%);
+      display: none;
     }
 
     .contact-page::before {
@@ -160,7 +160,7 @@
       flex-direction: column;
       align-items: stretch;
       justify-content: flex-start;
-      padding-top: 5.25rem;
+      padding-top: 7.5rem;
       padding-bottom: 0;
     }
 
@@ -187,11 +187,13 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
+      align-items: center;
       max-width: none;
     }
 
     .contact-links {
       margin-top: 0;
+      width: fit-content;
     }
 
     .contact-page footer {
