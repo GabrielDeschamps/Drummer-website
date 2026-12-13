@@ -82,7 +82,7 @@ const upcomingShows = [
     ticketLink: "#"
   },
   {
-    date: "7 NOV 2027",
+    date: "6 NOV 2027",
     band: "Cyclone",
     location: "tba",
     ticketLink: "#"
