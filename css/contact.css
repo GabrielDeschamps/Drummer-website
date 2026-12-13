@@ -174,13 +174,14 @@
 
     .contact-intro {
       width: fit-content;
-      max-width: min(100%, 22rem);
+      max-width: min(100%, 26rem);
       margin: 0.85rem auto 0;
       text-align: left;
     }
 
     .contact-intro p {
       margin: 0;
+      font-size: 1.2rem;
       line-height: 1.55;
     }
 
