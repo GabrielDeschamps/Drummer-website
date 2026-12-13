@@ -175,7 +175,8 @@
     .contact-intro {
       width: fit-content;
       max-width: min(100%, 22rem);
-      margin: 0.85rem auto 0;
+      margin-block: auto;
+      margin-inline: auto;
       text-align: left;
     }
 
@@ -202,15 +203,16 @@
 
     .contact-page .page-title {
       width: min(100%, 17.5rem);
+      flex-shrink: 0;
     }
 
     .contact-form-wrapper {
-      flex: 1;
+      flex: 0 0 auto;
       display: flex;
       flex-direction: column;
-      justify-content: center;
       align-items: center;
       max-width: none;
+      margin-bottom: auto;
     }
 
     .contact-links {
