@@ -156,7 +156,9 @@
 
     .contact-main {
       flex: 1 1 auto;
-      align-items: flex-start;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
       justify-content: flex-start;
       padding-top: 5.25rem;
       padding-bottom: 0;
@@ -166,15 +168,30 @@
       margin: 0.85rem 0 0;
     }
 
-    .contact-links {
-      margin-top: 1.15rem;
-    }
-
     .contact-page .container,
     .contact-page footer .container {
       width: min(100% - (2 * var(--page-gutter, 1.25rem)), 520px);
       max-width: 520px;
       margin-inline: auto;
+    }
+
+    .contact-page .contact-main > .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .contact-form-wrapper {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: none;
+    }
+
+    .contact-links {
+      margin-top: 0;
     }
 
     .contact-page footer {
