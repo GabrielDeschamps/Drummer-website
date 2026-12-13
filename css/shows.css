@@ -55,8 +55,8 @@
     color: var(--text-muted);
     font-size: 0.72rem;
     font-weight: 600;
-    font-style: italic;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-style: normal;
+    font-family: inherit;
     letter-spacing: 0;
     text-transform: none;
     line-height: 1;
