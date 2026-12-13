@@ -62,7 +62,8 @@
     transition: background 0.3s ease;
   }
   
-  .site-header.scrolled {
+  .site-header.scrolled,
+  .site-header:has(.nav.open) {
     background: rgba(12, 14, 16, 0.5);
     backdrop-filter: blur(12px);
   }
