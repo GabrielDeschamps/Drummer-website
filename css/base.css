@@ -126,17 +126,50 @@
   .nav-toggle span::after {
     content: '';
     display: block;
-    height: 1.5px;
+    height: 2px;
     width: 66.666%;
     background: var(--text);
     position: absolute;
     left: 50%;
+    border-radius: 999px;
     transform: translateX(-50%);
-    transition: 0.25s;
+    transition:
+      transform 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+      top 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+      width 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.2s ease,
+      background-color 0.2s ease;
   }
   .nav-toggle span { top: 50%; }
   .nav-toggle span::before { top: -7px; }
   .nav-toggle span::after { top: 7px; }
+
+  /* Open: bars morph into crossed drumsticks */
+  .site-header:has(.nav.open) .nav-toggle span {
+    background: transparent;
+  }
+
+  .site-header:has(.nav.open) .nav-toggle span::before,
+  .site-header:has(.nav.open) .nav-toggle span::after {
+    top: 0;
+    width: 72%;
+  }
+
+  .site-header:has(.nav.open) .nav-toggle span::before {
+    transform: translateX(-50%) rotate(42deg);
+  }
+
+  .site-header:has(.nav.open) .nav-toggle span::after {
+    transform: translateX(-50%) rotate(-42deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .nav-toggle span,
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      transition: none;
+    }
+  }
   
   /* Sections */
   .section { padding: 7rem 0; }
