@@ -37,6 +37,7 @@ const pastPosters = [
   { image: "images/posters/GMM 2023.jpg", name: "Cyclone", year: "2023" },
   { image: "images/posters/Gullegem 2023 Iron Mask.jpg", name: "Iron Mask", year: "2023" },
   { image: "images/posters/Keep It True 2023.jpg", name: "Cyclone", year: "2023" },
+  { image: "images/posters/Metal Experience Fest 2023.png", name: "Cyclone", year: "2023" },
   { image: "images/posters/True Thrash Fest 2023.jpg", name: "Cyclone", year: "2023" },
   { image: "images/posters/Alcatraz 2022.jpeg", name: "Cyclone", year: "2022" },
   { image: "images/posters/Skullfest 2022.jpeg", name: "Scavenger", year: "2022" },
