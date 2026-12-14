@@ -80,6 +80,10 @@
     letter-spacing: 0.02em;
     margin-bottom: 1rem;
     color: #fff;
+    text-shadow:
+      0 0 18px rgba(0, 0, 0, 0.45),
+      0 0 42px rgba(0, 0, 0, 0.35),
+      0 2px 12px rgba(0, 0, 0, 0.4);
   }
   
   .hero-content p {
