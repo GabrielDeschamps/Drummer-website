@@ -97,6 +97,8 @@
   
   .nav a.active {
     position: relative;
+    opacity: 1;
+    color: #fff;
   }
   
   .nav a.active::before {
