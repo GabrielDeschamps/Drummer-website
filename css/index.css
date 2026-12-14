@@ -137,9 +137,7 @@
     }
 
     .hero-credit {
-      right: var(--page-gutter, 1.25rem);
-      bottom: 0.7rem;
-      font-size: 0.62rem;
+      display: none;
     }
 
     .section-header {
