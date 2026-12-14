@@ -6,6 +6,12 @@
     place-items: center start;
     overflow: hidden;
   }
+
+  .hero-media {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
   
   .hero-bg {
     position: absolute;
@@ -13,12 +19,32 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 40%;
+    object-position: 58% 32%;
+    transform: scale(1.14);
+    transform-origin: center center;
+  }
+
+  .hero-bg--blur {
+    filter: blur(22px);
+    transform: scale(1.2);
+    -webkit-mask-image: linear-gradient(
+      to right,
+      #000 0%,
+      #000 34%,
+      transparent 62%
+    );
+    mask-image: linear-gradient(
+      to right,
+      #000 0%,
+      #000 34%,
+      transparent 62%
+    );
   }
   
   .hero-overlay {
     position: absolute;
     inset: 0;
+    z-index: 1;
     background: linear-gradient(to right, rgba(12,14,16,0.75) 0%, rgba(12,14,16,0.4) 45%, rgba(12,14,16,0.25) 100%);
   }
   
@@ -27,6 +53,18 @@
     z-index: 2;
     padding: 0 clamp(1.25rem, 8vw, 7.5rem);
     max-width: min(700px, 100%);
+  }
+
+  .hero-credit {
+    position: absolute;
+    right: clamp(0.85rem, 2.5vw, 1.5rem);
+    bottom: clamp(0.75rem, 2vw, 1.25rem);
+    z-index: 2;
+    margin: 0;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    color: rgba(232, 234, 237, 0.55);
+    text-align: right;
   }
   
   .hero-content h1 {
@@ -78,8 +116,32 @@
     }
 
     .hero-bg {
-      /* Shift crop left so the face sits clearer in the phone frame */
-      object-position: 72% 40%;
+      object-position: 68% 28%;
+      transform: scale(1.18);
+    }
+
+    .hero-bg--blur {
+      transform: scale(1.24);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 8%,
+        #000 28%,
+        #000 78%,
+        transparent 100%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        transparent 8%,
+        #000 28%,
+        #000 78%,
+        transparent 100%
+      );
+    }
+
+    .hero-credit {
+      right: var(--page-gutter, 1.25rem);
+      bottom: 0.7rem;
+      font-size: 0.62rem;
     }
 
     .section-header {
