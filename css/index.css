@@ -40,6 +40,27 @@
       transparent 52%
     );
   }
+
+  .hero-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: rgba(10, 12, 14, 0.24);
+    -webkit-mask-image: linear-gradient(
+      to right,
+      #000 0%,
+      #000 22%,
+      transparent 52%
+    );
+    mask-image: linear-gradient(
+      to right,
+      #000 0%,
+      #000 22%,
+      transparent 52%
+    );
+  }
   
   .hero-overlay {
     position: absolute;
@@ -63,7 +84,7 @@
     margin: 0;
     font-size: 0.68rem;
     letter-spacing: 0.06em;
-    color: rgba(232, 234, 237, 0.55);
+    color: rgba(156, 160, 166, 0.58);
     text-align: right;
   }
   
@@ -122,6 +143,23 @@
 
     .hero-bg--blur {
       transform: scale(1.24);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 8%,
+        #000 28%,
+        #000 78%,
+        transparent 100%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        transparent 8%,
+        #000 28%,
+        #000 78%,
+        transparent 100%
+      );
+    }
+
+    .hero-media::after {
       -webkit-mask-image: linear-gradient(
         to bottom,
         transparent 8%,
