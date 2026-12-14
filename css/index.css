@@ -25,19 +25,19 @@
   }
 
   .hero-bg--blur {
-    filter: blur(22px);
-    transform: scale(1.2);
+    filter: blur(12px);
+    transform: scale(1.18);
     -webkit-mask-image: linear-gradient(
       to right,
       #000 0%,
-      #000 34%,
-      transparent 62%
+      #000 22%,
+      transparent 52%
     );
     mask-image: linear-gradient(
       to right,
       #000 0%,
-      #000 34%,
-      transparent 62%
+      #000 22%,
+      transparent 52%
     );
   }
   
