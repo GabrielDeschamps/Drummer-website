@@ -23,7 +23,7 @@
   }
 
   .hero-bg--blur {
-    filter: blur(12px);
+    filter: blur(6px);
     transform: scale(1.04);
     transform-origin: center center;
     -webkit-mask-image: linear-gradient(
