@@ -19,7 +19,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 40%;
+    object-position: 44% 40%;
   }
 
   .hero-media::after {
@@ -28,7 +28,7 @@
     inset: 0;
     z-index: 1;
     pointer-events: none;
-    background: rgba(6, 8, 10, 0.94);
+    background: rgba(4, 6, 8, 0.98);
     -webkit-mask-image: linear-gradient(
       to right,
       #000 0%,
@@ -119,7 +119,7 @@
 
     .hero-bg {
       /* Shift crop left so the face sits clearer in the phone frame */
-      object-position: 72% 40%;
+      object-position: 68% 40%;
     }
 
     .hero-media::after {
