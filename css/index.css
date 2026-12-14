@@ -118,24 +118,21 @@
     }
 
     .hero-bg {
-      /* Shift crop left so the face sits clearer in the phone frame */
-      object-position: 68% 40%;
+      /* Frame the drummer + kit in the tall phone crop */
+      object-position: 58% 28%;
     }
 
     .hero-media::after {
-      -webkit-mask-image: linear-gradient(
-        to bottom,
-        transparent 8%,
-        #000 28%,
-        #000 78%,
-        transparent 100%
-      );
-      mask-image: linear-gradient(
-        to bottom,
-        transparent 8%,
-        #000 28%,
-        #000 78%,
-        transparent 100%
+      display: none;
+    }
+
+    .hero-overlay {
+      background: linear-gradient(
+        to top,
+        rgba(12, 14, 16, 0.72) 0%,
+        rgba(12, 14, 16, 0.28) 32%,
+        rgba(12, 14, 16, 0.08) 55%,
+        transparent 72%
       );
     }
 
