@@ -22,24 +22,6 @@
     object-position: center 40%;
   }
 
-  .hero-bg--blur {
-    filter: blur(6px);
-    transform: scale(1.04);
-    transform-origin: center center;
-    -webkit-mask-image: linear-gradient(
-      to right,
-      #000 0%,
-      #000 22%,
-      transparent 52%
-    );
-    mask-image: linear-gradient(
-      to right,
-      #000 0%,
-      #000 22%,
-      transparent 52%
-    );
-  }
-
   .hero-media::after {
     content: "";
     position: absolute;
@@ -138,24 +120,6 @@
     .hero-bg {
       /* Shift crop left so the face sits clearer in the phone frame */
       object-position: 72% 40%;
-    }
-
-    .hero-bg--blur {
-      transform: scale(1.06);
-      -webkit-mask-image: linear-gradient(
-        to bottom,
-        transparent 8%,
-        #000 28%,
-        #000 78%,
-        transparent 100%
-      );
-      mask-image: linear-gradient(
-        to bottom,
-        transparent 8%,
-        #000 28%,
-        #000 78%,
-        transparent 100%
-      );
     }
 
     .hero-media::after {
