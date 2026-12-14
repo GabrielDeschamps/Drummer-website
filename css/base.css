@@ -92,12 +92,13 @@
   
   .nav a:hover {
     opacity: 1;
-    color: #919898;
-    text-shadow: none;
+    color: #fff;
   }
   
   .nav a.active {
     position: relative;
+    opacity: 1;
+    color: #fff;
   }
   
   .nav a.active::before {
