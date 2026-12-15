@@ -64,6 +64,85 @@ function renderPosterWall(containerId) {
       openLightbox(pastPosters[index]);
     });
   });
+
+  initPosterHorizontalScroll();
+}
+
+function initPosterHorizontalScroll() {
+  const section = document.querySelector('.poster-scroll-section');
+  const pin = section && section.querySelector('.poster-scroll-pin');
+  const wall = document.getElementById('poster-wall');
+  if (!section || !pin || !wall || section.dataset.posterScrollBound === '1') return;
+  section.dataset.posterScrollBound = '1';
+
+  const desktopQuery = window.matchMedia('(min-width: 901px)');
+  let ticking = false;
+
+  const resetLayout = () => {
+    section.style.height = '';
+    wall.style.transform = '';
+  };
+
+  const measureScrollDistance = () => {
+    return Math.max(0, wall.scrollWidth - pin.clientWidth);
+  };
+
+  const updateSectionHeight = () => {
+    if (!desktopQuery.matches) {
+      resetLayout();
+      return;
+    }
+    const distance = measureScrollDistance();
+    section.style.height = `${pin.offsetHeight + distance}px`;
+  };
+
+  const updateTransform = () => {
+    if (!desktopQuery.matches) {
+      wall.style.transform = '';
+      return;
+    }
+
+    const distance = measureScrollDistance();
+    if (distance <= 0) {
+      wall.style.transform = 'translate3d(0, 0, 0)';
+      return;
+    }
+
+    const sectionTop = section.offsetTop;
+    const maxScroll = section.offsetHeight - window.innerHeight;
+    const progress = maxScroll > 0
+      ? Math.min(1, Math.max(0, (window.scrollY - sectionTop) / maxScroll))
+      : 0;
+
+    wall.style.transform = `translate3d(${-progress * distance}px, 0, 0)`;
+  };
+
+  const onScrollOrResize = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      updateSectionHeight();
+      updateTransform();
+      ticking = false;
+    });
+  };
+
+  updateSectionHeight();
+  updateTransform();
+
+  window.addEventListener('scroll', onScrollOrResize, { passive: true });
+  window.addEventListener('resize', onScrollOrResize);
+  if (typeof desktopQuery.addEventListener === 'function') {
+    desktopQuery.addEventListener('change', onScrollOrResize);
+  } else if (typeof desktopQuery.addListener === 'function') {
+    desktopQuery.addListener(onScrollOrResize);
+  }
+
+  // Recalc once images settle so track width is accurate
+  wall.querySelectorAll('img').forEach(img => {
+    if (img.complete) return;
+    img.addEventListener('load', onScrollOrResize, { once: true });
+  });
 }
 
 function renderProjects(containerId) {
