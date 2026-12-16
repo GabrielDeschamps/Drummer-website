@@ -1,5 +1,5 @@
 const pastPosters = [
-  { image: "images/posters/catacombfest2026.jpg", name: "Kludde", year: "2026" },
+  { image: "images/posters/Catacombfest2026-2.png", name: "Kludde", year: "2026" },
   { image: "images/posters/onceapunk2026.jpg", name: "Cyclone", year: "2026" },
   { image: "images/posters/ClubHell2026-2.jpg", name: "Cyclone", year: "2026" },
   { image: "images/posters/GruutLawijt2026.jpg", name: "Brave Murder Night", year: "2026" },
