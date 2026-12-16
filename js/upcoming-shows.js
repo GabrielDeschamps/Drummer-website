@@ -76,6 +76,12 @@ const upcomingShows = [
     ticketLink: "#"
   },
   {
+    date: "4 OCT 2027",
+    band: "Cyclone",
+    location: "tba",
+    ticketLink: "#"
+  },
+  {
     date: "6 NOV 2027",
     band: "Cyclone",
     location: "tba",
@@ -83,12 +89,6 @@ const upcomingShows = [
   },
   {
     date: "13 NOV 2027",
-    band: "Cyclone",
-    location: "tba",
-    ticketLink: "#"
-  },
-  {
-    date: "4 DEC 2027",
     band: "Cyclone",
     location: "tba",
     ticketLink: "#"
