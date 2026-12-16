@@ -24,7 +24,7 @@ const projects = [
       name: "Sanktas (live)"
     },
     {
-      period: "2025 - 2026",
+      period: "2026",
       name: "Kludde (live)"
     },
     {
