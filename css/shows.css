@@ -128,7 +128,7 @@
       position: sticky;
       top: 0;
       height: 100vh;
-      height: 100svh;
+      height: 100dvh;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -156,12 +156,15 @@
       margin: 0;
       padding: 0 clamp(1.5rem, 4vw, 3.5rem) 0.75rem;
       will-change: transform;
+      transform: translate3d(0, 0, 0);
     }
 
     .poster-tile {
-      width: clamp(200px, 18vw, 280px);
-      height: min(62vh, 620px);
-      aspect-ratio: auto;
+      /* ~30% wider than the first pass so less side-crop */
+      width: clamp(260px, 23.4vw, 364px);
+      height: auto;
+      aspect-ratio: 2 / 3;
+      max-height: min(68vh, 680px);
     }
 
     .poster-tile:nth-child(odd) {

@@ -83,17 +83,21 @@ function initPosterHorizontalScroll() {
     wall.style.transform = '';
   };
 
+  const viewportHeight = () => window.innerHeight;
+
   const measureScrollDistance = () => {
     return Math.max(0, wall.scrollWidth - pin.clientWidth);
   };
 
+  // Horizontal scrub only while the pin fills the viewport (sticky locked).
+  // Before that, normal vertical scroll brings the posters fully on screen.
   const updateSectionHeight = () => {
     if (!desktopQuery.matches) {
       resetLayout();
       return;
     }
     const distance = measureScrollDistance();
-    section.style.height = `${pin.offsetHeight + distance}px`;
+    section.style.height = `${viewportHeight() + distance}px`;
   };
 
   const updateTransform = () => {
@@ -103,16 +107,17 @@ function initPosterHorizontalScroll() {
     }
 
     const distance = measureScrollDistance();
-    if (distance <= 0) {
+    const pinTop = pin.getBoundingClientRect().top;
+
+    // Still scrolling the stage into view — keep posters locked
+    if (pinTop > 1 || distance <= 0) {
       wall.style.transform = 'translate3d(0, 0, 0)';
       return;
     }
 
     const sectionTop = section.offsetTop;
-    const maxScroll = section.offsetHeight - window.innerHeight;
-    const progress = maxScroll > 0
-      ? Math.min(1, Math.max(0, (window.scrollY - sectionTop) / maxScroll))
-      : 0;
+    const maxScroll = Math.max(1, section.offsetHeight - viewportHeight());
+    const progress = Math.min(1, Math.max(0, (window.scrollY - sectionTop) / maxScroll));
 
     wall.style.transform = `translate3d(${-progress * distance}px, 0, 0)`;
   };
