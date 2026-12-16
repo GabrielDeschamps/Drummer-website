@@ -77,7 +77,6 @@
     overflow: hidden;
     background: #111;
     cursor: pointer;
-    flex: 0 0 auto;
   }
   
   .poster-tile img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 0.45s ease; }
@@ -114,68 +113,6 @@
     margin-top: -2rem;
     margin-bottom: 5rem;
     padding-top: 0;
-  }
-
-  /* Desktop: Craft Ears–style pinned horizontal poster scroll */
-  @media (min-width: 901px) {
-    .poster-scroll-section {
-      padding-top: 0;
-      padding-bottom: 0;
-      margin: 0;
-    }
-
-    .poster-scroll-pin {
-      position: sticky;
-      top: 0;
-      height: 100vh;
-      height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      overflow: hidden;
-      padding: 5.5rem 0 2.5rem;
-      box-sizing: border-box;
-    }
-
-    .poster-scroll-section .subsection-title {
-      margin: 0 0 1.75rem;
-      padding: 0 clamp(1.5rem, 4vw, 3.5rem);
-      text-align: left;
-      flex: 0 0 auto;
-    }
-
-    .poster-wall {
-      display: flex;
-      flex: 1;
-      flex-wrap: nowrap;
-      align-items: flex-end;
-      gap: clamp(0.85rem, 1.4vw, 1.35rem);
-      width: max-content;
-      max-width: none;
-      min-height: 0;
-      margin: 0;
-      padding: 0 clamp(1.5rem, 4vw, 3.5rem) 0.75rem;
-      will-change: transform;
-      transform: translate3d(0, 0, 0);
-    }
-
-    .poster-tile {
-      /* ~30% wider than the first pass so less side-crop */
-      width: clamp(260px, 23.4vw, 364px);
-      height: auto;
-      aspect-ratio: 2 / 3;
-      max-height: min(68vh, 680px);
-    }
-
-    .poster-tile:nth-child(odd) {
-      align-self: flex-start;
-      margin-top: 0.5rem;
-    }
-
-    .poster-tile:nth-child(even) {
-      align-self: flex-end;
-      margin-bottom: 0.75rem;
-    }
   }
 
 /* Reduce space above Upcoming Shows */
