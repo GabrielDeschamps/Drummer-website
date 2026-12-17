@@ -12,6 +12,7 @@ const pastPosters = [
   { image: "images/posters/Alcatraz 2025.jpg", name: "Magic Kingdom", year: "2025" },
   { image: "images/posters/Gullegem 2025 Cyclone + Magic Kingdom.jpg", name: "Cyclone & Magic Kingdom", year: "2025" },
   { image: "images/posters/La Muerte Botanique 2025.jpg", name: "Cyclone", year: "2025" },
+  { image: "images/posters/HarryCyclone2025.png", name: "Cyclone", year: "2025" },
   { image: "images/posters/cyclone-missing/Hell Open Air 2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/Mentalfest 2025.jpg", name: "Iron Mask", year: "2025" },
   { image: "images/posters/XIV METALMERIA FEST.jpg", name: "Cyclone", year: "2025" },
