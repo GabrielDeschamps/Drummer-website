@@ -52,6 +52,7 @@ const pastPosters = [
   { image: "images/posters/HMM 2019.jpg", name: "Scavenger", year: "2019" },
   { image: "images/posters/MCC 2019.jpg", name: "Scavenger", year: "2019" },
   { image: "images/posters/Pekenrock 2019.jpg", name: "Scavenger", year: "2019" },
+  { image: "images/posters/VerlichteGeestScavenger2019.png", name: "Scavenger", year: "2019" },
   { image: "images/posters/Skinweaver 2019.jpg", name: "Skinweaver", year: "2019" },
   { image: "images/posters/Spauch 2019.jpg", name: "Spauch", year: "2019" },
   { image: "images/posters/Stormram 2019.jpg", name: "Primevil", year: "2019" },
