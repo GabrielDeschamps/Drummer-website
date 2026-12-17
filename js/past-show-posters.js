@@ -18,6 +18,7 @@ const pastPosters = [
   { image: "images/posters/Splinter Open Air 2025.jpg", name: "The Dead Run", year: "2025" },
   { image: "images/posters/TDR - Gonzo 2025.jpeg", name: "The Dead Run", year: "2025" },
   { image: "images/posters/Scavenger helicon fest POLAND 2025.jpg", name: "Scavenger", year: "2025" },
+  { image: "images/posters/KlokfestScavenger2025.png", name: "Scavenger", year: "2025" },
   { image: "images/posters/cyclone-missing/Break The Dark 2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/Aauwijzer Cyclone 2024.jpg", name: "Cyclone", year: "2024" },
   { image: "images/posters/Alcatraz 2024.jpg", name: "Cyclone", year: "2024" },
