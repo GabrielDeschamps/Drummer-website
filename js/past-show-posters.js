@@ -56,6 +56,7 @@ const pastPosters = [
   { image: "images/posters/Stormram 2019.jpg", name: "Primevil", year: "2019" },
   { image: "images/posters/Spauch 2019.jpg", name: "Spauch", year: "2019" },
   { image: "images/posters/Skinweaver 2019.jpg", name: "Skinweaver", year: "2019" },
+  { image: "images/posters/DeVerlichteGeestSkinweaver2018.png", name: "Skinweaver", year: "2018" },
   { image: "images/posters/Kapelrock 2018.jpg", name: "Primevil", year: "2018" },
   { image: "images/posters/Havok-Bloodrocuted at De Klinker.jpg", name: "Bloodrocuted", year: "2016" }
 ];
