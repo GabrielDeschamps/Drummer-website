@@ -44,6 +44,7 @@ const pastPosters = [
   { image: "images/posters/Keep It True 2023.jpg", name: "Cyclone", year: "2023" },
   { image: "images/posters/Cyclone + Liar Cinema Aalst.jpeg", name: "Cyclone", year: "2023" },
   { image: "images/posters/Gullegem 2023 Iron Mask.jpg", name: "Iron Mask", year: "2023" },
+  { image: "images/posters/TheDeadRun2023.jpg", name: "The Dead Run", year: "2023" },
   { image: "images/posters/Alcatraz 2022.jpeg", name: "Cyclone", year: "2022" },
   { image: "images/posters/Skullfest 2022.jpeg", name: "Scavenger", year: "2022" },
   { image: "images/posters/No Playback Festival 2022.jpg", name: "Scavenger", year: "2022" },
