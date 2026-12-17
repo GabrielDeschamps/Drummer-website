@@ -62,5 +62,6 @@ const pastPosters = [
   { image: "images/posters/DeVerlichteGeestSkinweaver2018.png", name: "Skinweaver", year: "2018" },
   { image: "images/posters/Kapelrock 2018.jpg", name: "Primevil", year: "2018" },
   { image: "images/posters/Havok-Bloodrocuted at De Klinker.jpg", name: "Bloodrocuted", year: "2016" },
-  { image: "images/posters/Sanity2013.png", name: "Sanity's Rage", year: "2013" }
+  { image: "images/posters/Sanity2013.png", name: "Sanity's Rage", year: "2013" },
+  { image: "images/posters/SanityHuntress2013.png", name: "Sanity's Rage", year: "2013" }
 ];
