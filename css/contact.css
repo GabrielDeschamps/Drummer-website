@@ -11,6 +11,19 @@
     position: relative;
   }
 
+  .contact-photo-credit {
+    position: absolute;
+    right: clamp(0.85rem, 2.5vw, 1.5rem);
+    bottom: clamp(0.75rem, 2vw, 1.25rem);
+    z-index: 2;
+    margin: 0;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    color: rgba(156, 160, 166, 0.58);
+    text-align: right;
+    pointer-events: none;
+  }
+
   .page-title {
     font-size: clamp(2rem, 6vw, 2.75rem);
     font-weight: 600;
@@ -130,6 +143,10 @@
       background-image: url('../images/scavenger studio 2 edit.jpg');
       /* Shift right so the face sits more in frame on narrow screens */
       background-position: 68% 22%;
+    }
+
+    .contact-photo-credit {
+      display: none;
     }
 
     /* Stay with the visible page. Fixed positioning on iPhone sits under the browser bar. */
