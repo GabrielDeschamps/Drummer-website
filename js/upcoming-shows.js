@@ -4,12 +4,6 @@
 
 const upcomingShows = [
   {
-    date: "19 DEC 2026",
-    band: "Kludde",
-    location: "Catacombfest Winter • Wilrijk, BE",
-    ticketLink: "https://fb.me/e/8vyyBkiya"
-  },
-  {
     date: "6 FEB 2027",
     band: "Cyclone",
     location: "Metal Inferno • Arnhem, NL",
