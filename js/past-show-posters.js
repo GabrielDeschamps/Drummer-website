@@ -17,6 +17,7 @@ const pastPosters = [
   { image: "images/posters/La Muerte Botanique 2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/TDR - Gonzo 2025.jpeg", name: "The Dead Run", year: "2025" },
   { image: "images/posters/Cyclone augsbangers 2025.jpg", name: "Cyclone", year: "2025" },
+  { image: "images/posters/Cyclone-PITP2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/Splinter Open Air 2025.jpg", name: "The Dead Run", year: "2025" },
   { image: "images/posters/Alcatraz 2025.jpg", name: "Magic Kingdom", year: "2025" },
   { image: "images/posters/Cyclone-HeadbangersOA2025.jpg", name: "Cyclone", year: "2025" },
