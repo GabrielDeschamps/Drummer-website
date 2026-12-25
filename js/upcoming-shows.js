@@ -60,8 +60,8 @@ const upcomingShows = [
   {
     date: "8 JUL 2027",
     band: "Cyclone",
-    location: "tba",
-    ticketLink: "#"
+    location: "Obscene Extreme • Hradec Králové, CZ",
+    ticketLink: "https://fb.me/e/ac1jWrAGs"
   },
   {
     date: "25 SEP 2027",
