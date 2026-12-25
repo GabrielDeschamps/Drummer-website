@@ -42,7 +42,7 @@ const upcomingShows = [
   {
     date: "14 MAY 2027",
     band: "Cyclone",
-    location: "Newcastle, ENG",
+    location: "Brofest • Newcastle, ENG",
     ticketLink: "https://fb.me/e/hnNkGMyE2"
   },
   {
