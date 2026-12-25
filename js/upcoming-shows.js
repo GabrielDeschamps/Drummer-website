@@ -25,7 +25,7 @@ const upcomingShows = [
     date: "13 MAR 2027",
     band: "Cyclone",
     location: "Zik Zak • Ittre, BE",
-    ticketLink: "#"
+    ticketLink: "https://fb.me/e/8y41MfrnD"
   },
   {
     date: "17 APR 2027",
