@@ -76,9 +76,9 @@ const upcomingShows = [
     ticketLink: "#"
   },
   {
-    date: "6 NOV 2027",
+    date: "7 NOV 2027",
     band: "Cyclone",
-    location: "tba",
+    location: "Stravaganza • Waregem, BE",
     ticketLink: "#"
   },
   {
