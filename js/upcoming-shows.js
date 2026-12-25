@@ -43,7 +43,7 @@ const upcomingShows = [
     date: "14 MAY 2027",
     band: "Cyclone",
     location: "Newcastle, ENG",
-    ticketLink: "#"
+    ticketLink: "https://fb.me/e/hnNkGMyE2"
   },
   {
     date: "22 MAY 2027",
