@@ -28,6 +28,12 @@ const upcomingShows = [
     ticketLink: "https://fb.me/e/8y41MfrnD"
   },
   {
+    date: "26 MAR 2027",
+    band: "Rudenya",
+    location: "Muziekcafé Elpee • Deinze, BE",
+    ticketLink: "#"
+  },
+  {
     date: "17 APR 2027",
     band: "Cyclone",
     location: "Thrash Speed Burn • Oberhausen, DE",
@@ -72,7 +78,7 @@ const upcomingShows = [
   {
     date: "8 OCT 2027",
     band: "Cyclone",
-    location: "tba",
+    location: "Limburg, BE",
     ticketLink: "#"
   },
   {
@@ -83,12 +89,6 @@ const upcomingShows = [
   },
   {
     date: "13 NOV 2027",
-    band: "Cyclone",
-    location: "tba",
-    ticketLink: "#"
-  },
-  {
-    date: "4 DEC 2027",
     band: "Cyclone",
     location: "tba",
     ticketLink: "#"
