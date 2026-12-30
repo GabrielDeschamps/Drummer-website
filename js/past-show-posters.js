@@ -25,6 +25,7 @@ const pastPosters = [
   { image: "images/posters/Cyclone-HeadbangersOA2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/HarryCyclone2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/cyclone-missing/Hell Open Air 2025.jpg", name: "Cyclone", year: "2025" },
+  { image: "images/posters/Cyclone x LaMuerte Casino 2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/Cyclone-TSB-2025.jpg", name: "Cyclone", year: "2025" },
   { image: "images/posters/Gullegem 2025 Cyclone + Magic Kingdom.jpg", name: "Cyclone & Magic Kingdom", year: "2025" },
   { image: "images/posters/XIV METALMERIA FEST.jpg", name: "Cyclone", year: "2025" },
