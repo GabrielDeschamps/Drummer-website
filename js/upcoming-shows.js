@@ -18,7 +18,7 @@ const upcomingShows = [
   {
     date: "6 MAR 2027",
     band: "Cyclone",
-    location: "Murcia, ESP",
+    location: "HMC Festival • Murcia, ESP",
     ticketLink: "#"
   },
   {
