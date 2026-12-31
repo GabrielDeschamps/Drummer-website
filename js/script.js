@@ -67,8 +67,7 @@ function formatShowLocation(location) {
   if (!match) return escapeShowText(text);
   const flag = SHOW_COUNTRY_FLAGS[match[2].toUpperCase()];
   if (!flag) return escapeShowText(text);
-  const place = match[1].trim();
-  return `${escapeShowText(place)} <span class="show-flag" role="img" aria-label="${flag.name}" title="${flag.name}">${flag.svg}</span>`;
+  return `${escapeShowText(text.trim())} <span class="show-flag" role="img" aria-label="${flag.name}" title="${flag.name}">${flag.svg}</span>`;
 }
 
 // ========== RENDER FUNCTIONS ==========
