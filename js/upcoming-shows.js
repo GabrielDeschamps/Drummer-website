@@ -86,11 +86,5 @@ const upcomingShows = [
     band: "Cyclone",
     location: "Stravaganza • Waregem, BE",
     ticketLink: "#"
-  },
-  {
-    date: "13 NOV 2027",
-    band: "Cyclone",
-    location: "tba",
-    ticketLink: "#"
   }
 ];
