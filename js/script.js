@@ -24,6 +24,53 @@ if (navToggle && nav) {
 
 const SHOW_FACEBOOK_ICON = `<svg class="btn-tickets-fb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>`;
 
+const SHOW_COUNTRY_FLAGS = {
+  BE: {
+    name: 'Belgium',
+    svg: '<svg viewBox="0 0 9 6" aria-hidden="true" focusable="false"><rect width="3" height="6" fill="#000"/><rect x="3" width="3" height="6" fill="#FDDA24"/><rect x="6" width="3" height="6" fill="#EF3340"/></svg>'
+  },
+  NL: {
+    name: 'Netherlands',
+    svg: '<svg viewBox="0 0 9 6" aria-hidden="true" focusable="false"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#FFF"/><rect y="4" width="9" height="2" fill="#21468B"/></svg>'
+  },
+  DE: {
+    name: 'Germany',
+    svg: '<svg viewBox="0 0 9 6" aria-hidden="true" focusable="false"><rect width="9" height="2" fill="#000"/><rect y="2" width="9" height="2" fill="#DD0000"/><rect y="4" width="9" height="2" fill="#FFCE00"/></svg>'
+  },
+  CZ: {
+    name: 'Czechia',
+    svg: '<svg viewBox="0 0 9 6" aria-hidden="true" focusable="false"><rect width="9" height="3" fill="#FFF"/><rect y="3" width="9" height="3" fill="#D7141A"/><polygon points="0,0 4.5,3 0,6" fill="#11457E"/></svg>'
+  },
+  ES: {
+    name: 'Spain',
+    svg: '<svg viewBox="0 0 9 6" aria-hidden="true" focusable="false"><rect width="9" height="6" fill="#AA151B"/><rect y="1.5" width="9" height="3" fill="#F1BF00"/></svg>'
+  },
+  ENG: {
+    name: 'England',
+    svg: '<svg viewBox="0 0 9 6" aria-hidden="true" focusable="false"><rect width="9" height="6" fill="#FFF"/><rect x="3.5" width="2" height="6" fill="#CE1124"/><rect y="2" width="9" height="2" fill="#CE1124"/></svg>'
+  }
+};
+SHOW_COUNTRY_FLAGS.ESP = SHOW_COUNTRY_FLAGS.ES;
+
+function escapeShowText(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function formatShowLocation(location) {
+  if (location == null || location === '') return '';
+  const text = String(location);
+  const match = text.match(/^(.*),\s*([A-Za-z]{2,3})\s*$/);
+  if (!match) return escapeShowText(text);
+  const flag = SHOW_COUNTRY_FLAGS[match[2].toUpperCase()];
+  if (!flag) return escapeShowText(text);
+  const place = match[1].trim();
+  return `${escapeShowText(place)} <span class="show-flag" role="img" aria-label="${flag.name}" title="${flag.name}">${flag.svg}</span>`;
+}
+
 // ========== RENDER FUNCTIONS ==========
 function renderUpcomingShows(containerId) {
   const container = document.getElementById(containerId);
@@ -31,10 +78,10 @@ function renderUpcomingShows(containerId) {
 
   container.innerHTML = upcomingShows.map(show => `
     <div class="show-row">
-      <div class="show-date">${show.date}</div>
+      <div class="show-date">${escapeShowText(show.date)}</div>
       <div class="show-info">
-        <div class="show-venue">${show.band}</div>
-        <div class="show-location">${show.location}</div>
+        <div class="show-venue">${escapeShowText(show.band)}</div>
+        <div class="show-location">${formatShowLocation(show.location)}</div>
       </div>
       ${show.ticketLink && show.ticketLink !== '#'
         ? `<a href="${show.ticketLink}" class="btn-tickets" target="_blank" rel="noopener" aria-label="Facebook event"><span class="btn-tickets-label">More info</span><span class="btn-tickets-icon">${SHOW_FACEBOOK_ICON}</span></a>`

@@ -41,6 +41,24 @@
   .show-date { font-size: 0.85rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; }
   .show-venue { font-size: 1.15rem; font-weight: 600; text-transform: uppercase; overflow-wrap: anywhere; }
   .show-location { font-size: 0.9rem; color: var(--text-muted); overflow-wrap: anywhere; }
+
+  .show-flag {
+    display: inline-block;
+    width: 1.15em;
+    height: 0.78em;
+    margin-left: 0.2em;
+    vertical-align: -0.1em;
+    border-radius: 1px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px rgba(232, 234, 237, 0.28);
+    line-height: 0;
+  }
+
+  .show-flag svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
   
   .btn-tickets {
     font-size: 0.75rem;
