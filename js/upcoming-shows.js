@@ -70,12 +70,6 @@ const upcomingShows = [
     ticketLink: "https://fb.me/e/ac1jWrAGs"
   },
   {
-    date: "25 SEP 2027",
-    band: "Cyclone",
-    location: "tba",
-    ticketLink: "#"
-  },
-  {
     date: "8 OCT 2027",
     band: "Cyclone",
     location: "Limburg, BE",
