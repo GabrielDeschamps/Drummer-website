@@ -54,13 +54,13 @@ const upcomingShows = [
   {
     date: "22 MAY 2027",
     band: "Cyclone",
-    location: "Bastion 5 • Dendermonde, BE",
+    location: "Bastion Vijf • Dendermonde, BE",
     ticketLink: "https://facebook.com/events/s/cyclone-evisarize-headless-hun/1929043668438911/"
   },
   {
     date: "29 MAY 2027",
     band: "Brave Murder Night",
-    location: "Bastion 5 • Dendermonde, BE",
+    location: "Bastion Vijf • Dendermonde, BE",
     ticketLink: "#"
   },
   {
